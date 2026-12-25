@@ -28,6 +28,33 @@ Optimize storage and query costs using lifecycle policies, partitioning, and com
 Scenario: Retail Sales Analytics
 A retail company operates multiple physical stores and an online shopping platform.
 
+🏗️ Solution Architecture
+
+The following diagram illustrates the serverless AWS Data Lake architecture designed for the Retail Analytics use case.
+
+It demonstrates the complete data lifecycle, from real-time ingestion through Kinesis Data Firehose to data storage, transformation, querying, governance, and business intelligence.
+
+
+
+Architecture Components
+
+Amazon S3: Three-zone data lake (Raw, Curated, Aggregated).
+
+Kinesis Data Firehose: Real-time data ingestion and delivery.
+
+AWS Glue: Schema discovery, Data Catalog, and ETL processing.
+
+Amazon Athena: Serverless SQL analytics.
+
+AWS Lake Formation: Fine-grained data governance.
+
+Amazon QuickSight: Interactive dashboards with SPICE.
+
+Amazon EventBridge Scheduler: Automated pipeline scheduling.
+
+IAM & AWS KMS: Access management and encryption.
+
+
 The company generates transactional records containing:
 
 Transaction ID
